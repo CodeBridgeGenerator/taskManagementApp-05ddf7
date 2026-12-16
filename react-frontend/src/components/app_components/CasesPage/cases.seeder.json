@@ -1,0 +1,21 @@
+[
+    {
+        "caseNumber": "00001001",
+        "subject": "POS terminal offline",
+        "status": "New",
+        "priority": "High",
+        "origin": "Phone",
+        "type": "Problem",
+        "contactName": "Sarah Lim",
+        "ownerName": "Alex Tan"
+    },
+    {
+        "caseNumber": "00001002",
+        "subject": "Billing question on renew",
+        "status": "Working",
+        "priority": "Medium",
+        "origin": "Email",
+        "type": "Question",
+        "ownerName": "Sara Lim"
+    }
+]

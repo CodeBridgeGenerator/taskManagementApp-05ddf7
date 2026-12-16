@@ -1,0 +1,36 @@
+[
+    {
+        "fullName": "Priya Nair",
+        "company": "Bright Labs",
+        "email": "priya@brightlabs.io",
+        "phone": "+60 12-345 6789",
+        "title": "CTO",
+        "status": "New",
+        "source": "Web",
+        "rating": "Hot",
+        "industry": "Technology",
+        "city": "Singapore",
+        "ownerName": "Alex Tan"
+    },
+    {
+        "fullName": "James Cole",
+        "company": "Northwind",
+        "email": "james@northwind.com",
+        "status": "Working",
+        "source": "Partner Referral",
+        "rating": "Warm",
+        "industry": "Retail",
+        "city": "KL",
+        "ownerName": "Alex Tan"
+    },
+    {
+        "fullName": "Mei Chen",
+        "company": "Umbrella Health",
+        "email": "mei@umbrella.health",
+        "status": "Nurturing",
+        "source": "Event",
+        "rating": "Cold",
+        "industry": "Healthcare",
+        "ownerName": "Sara Lim"
+    }
+]

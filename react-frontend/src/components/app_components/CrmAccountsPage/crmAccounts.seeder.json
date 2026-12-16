@@ -1,0 +1,25 @@
+[
+    {
+        "name": "Acme Trading",
+        "accountNumber": "A-1001",
+        "accountType": "Customer",
+        "industry": "Retail",
+        "website": "https://acme.example",
+        "billingCity": "Kuala Lumpur",
+        "annualRevenue": 2500000,
+        "employees": 120,
+        "ownerName": "Alex Tan",
+        "sla": "Gold"
+    },
+    {
+        "name": "Bright Labs",
+        "accountNumber": "A-1002",
+        "accountType": "Prospect",
+        "industry": "Technology",
+        "billingCity": "Singapore",
+        "annualRevenue": 800000,
+        "employees": 35,
+        "ownerName": "Sara Lim",
+        "sla": "Silver"
+    }
+]

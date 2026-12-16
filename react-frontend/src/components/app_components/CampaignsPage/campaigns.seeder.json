@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Q4 Webinar — Modern POS",
+        "status": "In Progress",
+        "type": "Webinar",
+        "budgetedCost": 5000,
+        "expectedRevenue": 120000,
+        "numberOfLeads": 48,
+        "ownerName": "Sara Lim"
+    },
+    {
+        "name": "Partner referral push",
+        "status": "Planned",
+        "type": "Advertisement",
+        "budgetedCost": 2000,
+        "expectedRevenue": 40000,
+        "numberOfLeads": 0,
+        "ownerName": "Alex Tan"
+    }
+]

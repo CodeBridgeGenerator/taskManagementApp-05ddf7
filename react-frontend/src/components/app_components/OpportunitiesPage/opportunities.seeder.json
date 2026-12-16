@@ -1,0 +1,35 @@
+[
+    {
+        "name": "Acme — POS rollout",
+        "amount": 85000,
+        "stage": "Proposal",
+        "forecastCategory": "Commit",
+        "probability": 60,
+        "closeDate": "2026-12-31",
+        "opportunityType": "New Business",
+        "nextStep": "Send revised quote",
+        "ownerName": "Alex Tan"
+    },
+    {
+        "name": "Bright Labs — Pilot",
+        "amount": 22000,
+        "stage": "Qualification",
+        "forecastCategory": "Pipeline",
+        "probability": 25,
+        "closeDate": "2027-01-15",
+        "opportunityType": "New Business",
+        "nextStep": "Discovery call",
+        "ownerName": "Sara Lim"
+    },
+    {
+        "name": "Northwind renew",
+        "amount": 14500,
+        "stage": "Negotiation",
+        "forecastCategory": "Best Case",
+        "probability": 75,
+        "closeDate": "2026-12-20",
+        "opportunityType": "Renewal",
+        "nextStep": "Final pricing",
+        "ownerName": "Alex Tan"
+    }
+]

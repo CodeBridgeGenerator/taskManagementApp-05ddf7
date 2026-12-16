@@ -1,0 +1,5708 @@
+{
+  "projectName": "taskManagementApp",
+  "description": "",
+  "auth": "jwt",
+  "database": {
+    "_id": "6718ba9bc686b63c57a218e6",
+    "type": "database",
+    "name": "mongodb",
+    "label": "MongoDB",
+    "appName": "mongodb-database",
+    "pathToLogo": {
+      "s": "/assets/applications_logos/mongodb-s.png",
+      "l": "/assets/applications_logos/mongodb.png"
+    },
+    "configFileRelativePath": null,
+    "disabled": false,
+    "createdAt": "2024-10-23T08:58:03.145Z",
+    "updatedAt": "2024-10-23T08:58:03.145Z"
+  },
+  "stack": [
+    {
+      "appName": "nodejs-backend",
+      "environments": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pathToLogo": {
+        "s": "/assets/applications_logos/nodejs-s.png",
+        "l": "/assets/applications_logos/nodejs.png"
+      },
+      "type": "backend",
+      "name": "nodejs",
+      "label": "Node.js Express Feathers.js",
+      "versions": []
+    },
+    {
+      "appName": "react-frontend",
+      "environments": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pathToLogo": {
+        "s": "/assets/applications_logos/react-s.png",
+        "l": "/assets/applications_logos/react.png"
+      },
+      "type": "frontend",
+      "name": "react",
+      "label": "React JavaScript",
+      "versions": []
+    }
+  ],
+  "appearance": {
+    "theme": "lara-light-teal",
+    "appMenu": "My app",
+    "appIcon": "Home",
+    "fontFamily": "Inter, sans-serif",
+    "fontSize": "14px",
+    "services": {
+      "tasks": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 10,
+        "dialogFieldsPerRow": 3,
+        "appMenu": "My app",
+        "appIcon": "Home",
+        "menu": "",
+        "icon": "GenAI",
+        "menuIcon": "Home",
+        "menus": [
+          {
+            "label": "Menu 1",
+            "icon": "Admin"
+          }
+        ]
+      },
+      "collaborators": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 10,
+        "dialogFieldsPerRow": 3,
+        "appMenu": "My app",
+        "appIcon": "Home",
+        "menu": "Menu 1",
+        "icon": "Email",
+        "menuIcon": "Admin",
+        "menus": [
+          {
+            "label": "Menu 1",
+            "icon": "Admin"
+          }
+        ]
+      },
+      "progressNotes": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 10,
+        "dialogFieldsPerRow": 3,
+        "appMenu": "My app",
+        "appIcon": "Home",
+        "menu": "",
+        "icon": "DepartmentAdmin",
+        "menuIcon": "Home",
+        "menus": [
+          {
+            "label": "Menu 1",
+            "icon": "Admin"
+          }
+        ]
+      }
+    }
+  },
+  "services": [
+    {
+      "serviceName": "tasks",
+      "databaseName": "tasks",
+      "displayName": "Tasks",
+      "description": "",
+      "icon": "pi pi-box",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [
+        "users"
+      ],
+      "schemaList": [
+        {
+          "fieldName": "title",
+          "type": "String",
+          "enumValues": [],
+          "setValues": [],
+          "jsonSchema": null,
+          "colWidth": 6,
+          "protected": false,
+          "unique": false,
+          "lowercase": false,
+          "uppercase": false,
+          "trim": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "deletable": true,
+          "sortable": true,
+          "required": true,
+          "component": "p",
+          "label": "Title",
+          "faker": {
+            "module": "lorem",
+            "subModule": "sentence",
+            "args": "8",
+            "skip": false,
+            "_id": "6ab3540e567b7955de05ff9a"
+          },
+          "isMultiple": false,
+          "isManyToMany": false,
+          "max": 150,
+          "index": true,
+          "autocomplete": false,
+          "lazy": false,
+          "reverse": false,
+          "morph": false,
+          "through": false,
+          "args": [],
+          "auditing": true,
+          "warehousing": true,
+          "searchable": false,
+          "mode": "currency",
+          "currency": {
+            "currency": "MYR",
+            "locale": "en-US"
+          },
+          "isCbBaseline": false,
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "description",
+          "type": "String",
+          "enumValues": [],
+          "setValues": [],
+          "jsonSchema": null,
+          "colWidth": 6,
+          "protected": false,
+          "unique": false,
+          "lowercase": false,
+          "uppercase": false,
+          "trim": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "deletable": true,
+          "sortable": true,
+          "required": false,
+          "component": "p",
+          "label": "Description",
+          "faker": {
+            "module": "lorem",
+            "subModule": "sentence",
+            "args": "8",
+            "skip": false,
+            "_id": "6ab3540e567b7955de05ff9b"
+          },
+          "isMultiple": false,
+          "isManyToMany": false,
+          "max": 150,
+          "index": true,
+          "autocomplete": false,
+          "lazy": false,
+          "reverse": false,
+          "morph": false,
+          "through": false,
+          "args": [],
+          "auditing": true,
+          "warehousing": true,
+          "searchable": false,
+          "mode": "currency",
+          "currency": {
+            "currency": "MYR",
+            "locale": "en-US"
+          },
+          "isCbBaseline": false,
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "priority",
+          "type": "Number",
+          "enumValues": [],
+          "setValues": [],
+          "jsonSchema": null,
+          "colWidth": 6,
+          "protected": false,
+          "unique": false,
+          "lowercase": false,
+          "uppercase": false,
+          "trim": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "deletable": true,
+          "sortable": true,
+          "required": false,
+          "component": "p_number",
+          "label": "Priority",
+          "faker": {
+            "module": "finance",
+            "subModule": "amount",
+            "skip": false,
+            "_id": "6ab3540e567b7955de05ff9c"
+          },
+          "isMultiple": false,
+          "isManyToMany": false,
+          "max": 10000000,
+          "index": false,
+          "autocomplete": false,
+          "lazy": false,
+          "reverse": false,
+          "morph": false,
+          "through": false,
+          "args": [],
+          "auditing": true,
+          "warehousing": true,
+          "searchable": false,
+          "mode": "currency",
+          "currency": {
+            "currency": "MYR",
+            "locale": "en-US"
+          },
+          "isCbBaseline": false,
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "dueDate",
+          "type": "Date",
+          "enumValues": [],
+          "setValues": [],
+          "jsonSchema": null,
+          "colWidth": 6,
+          "protected": false,
+          "unique": false,
+          "lowercase": false,
+          "uppercase": false,
+          "trim": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "deletable": true,
+          "sortable": true,
+          "required": true,
+          "component": "p_date",
+          "label": "Due Date",
+          "faker": {
+            "module": "date",
+            "subModule": "soon",
+            "skip": false,
+            "_id": "6ab3540e567b7955de05ff9d"
+          },
+          "isMultiple": false,
+          "isManyToMany": false,
+          "min": null,
+          "max": null,
+          "index": false,
+          "autocomplete": false,
+          "lazy": false,
+          "reverse": false,
+          "morph": false,
+          "through": false,
+          "args": [],
+          "auditing": true,
+          "warehousing": true,
+          "searchable": false,
+          "mode": "currency",
+          "currency": {
+            "currency": "MYR",
+            "locale": "en-US"
+          },
+          "isCbBaseline": false,
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "status",
+          "type": "Boolean",
+          "enumValues": [],
+          "setValues": [],
+          "jsonSchema": null,
+          "colWidth": 6,
+          "protected": false,
+          "unique": false,
+          "lowercase": false,
+          "uppercase": false,
+          "trim": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "deletable": true,
+          "sortable": false,
+          "required": false,
+          "component": "p_boolean",
+          "label": "Status",
+          "faker": {
+            "module": "datatype",
+            "subModule": "boolean",
+            "skip": false,
+            "_id": "6ab3540e567b7955de05ff9e"
+          },
+          "isMultiple": false,
+          "isManyToMany": false,
+          "index": false,
+          "autocomplete": false,
+          "lazy": false,
+          "reverse": false,
+          "morph": false,
+          "through": false,
+          "args": [],
+          "auditing": true,
+          "warehousing": true,
+          "searchable": false,
+          "mode": "currency",
+          "currency": {
+            "currency": "MYR",
+            "locale": "en-US"
+          },
+          "isCbBaseline": false,
+          "reference": {
+            "identifierFieldName": []
+          }
+        }
+      ],
+      "layout": false,
+      "seeder": [],
+      "skip": false,
+      "downloadable": true,
+      "uploadable": true,
+      "sharable": true,
+      "ai": true,
+      "mobile": true,
+      "warehouse": true,
+      "serviceHooks": {
+        "mustLoginAllBefore": true,
+        "mustLoginCreatedBefore": false,
+        "mustLoginGetBefore": false,
+        "mustLoginFindBefore": false,
+        "mustLoginUpdateBefore": false,
+        "mustLoginPatchBefore": false,
+        "mustLoginRemoveBefore": false,
+        "mustLoginAllAfter": false,
+        "mustLoginFindAfter": false,
+        "mustLoginGetAfter": false,
+        "mustLoginCreatedAfter": false,
+        "mustLoginUpdateAfter": false,
+        "mustLoginPatchAfter": false,
+        "mustLoginRemoveAfter": false,
+        "mustLoginAllError": false,
+        "mustLoginFindError": false,
+        "mustLoginGetError": false,
+        "mustLoginCreatedError": false,
+        "mustLoginUpdateError": false,
+        "mustLoginPatchError": false,
+        "mustLoginRemoveError": false,
+        "_id": "6ab3540e567b7955de05ff9f"
+      },
+      "isCbService": false,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 10,
+        "dialogFieldsPerRow": 3,
+        "appMenu": "My app",
+        "appIcon": "Home",
+        "menu": "",
+        "icon": "GenAI",
+        "menuIcon": "Home",
+        "menus": [
+          {
+            "label": "Menu 1",
+            "icon": "Admin"
+          }
+        ]
+      }
+    },
+    {
+      "serviceName": "collaborators",
+      "databaseName": "collaborators",
+      "displayName": "Collaborators",
+      "description": "",
+      "icon": "pi pi-box",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [
+        "users"
+      ],
+      "schemaList": [
+        {
+          "fieldName": "user",
+          "type": "String",
+          "enumValues": [],
+          "setValues": [],
+          "jsonSchema": null,
+          "colWidth": 6,
+          "protected": false,
+          "unique": false,
+          "lowercase": false,
+          "uppercase": false,
+          "trim": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "deletable": true,
+          "sortable": true,
+          "required": false,
+          "component": "p",
+          "label": "User",
+          "faker": {
+            "module": "lorem",
+            "subModule": "sentence",
+            "args": "8",
+            "skip": false,
+            "_id": "6ab3540e567b7955de05ffa1"
+          },
+          "isMultiple": false,
+          "isManyToMany": false,
+          "max": 150,
+          "index": true,
+          "autocomplete": false,
+          "lazy": false,
+          "reverse": false,
+          "morph": false,
+          "through": false,
+          "args": [],
+          "auditing": true,
+          "warehousing": true,
+          "searchable": false,
+          "mode": "currency",
+          "currency": {
+            "currency": "MYR",
+            "locale": "en-US"
+          },
+          "isCbBaseline": false,
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "task",
+          "type": "ObjectId",
+          "enumValues": [],
+          "setValues": [],
+          "jsonSchema": null,
+          "colWidth": 6,
+          "protected": false,
+          "unique": false,
+          "lowercase": false,
+          "uppercase": false,
+          "trim": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "deletable": true,
+          "sortable": false,
+          "required": false,
+          "component": "dropdown",
+          "label": "Task",
+          "faker": {
+            "module": "database",
+            "subModule": "mongodbObjectId",
+            "skip": false,
+            "_id": "6ab3540e567b7955de05ffa2"
+          },
+          "isMultiple": false,
+          "isManyToMany": false,
+          "index": false,
+          "autocomplete": false,
+          "lazy": false,
+          "reverse": false,
+          "morph": false,
+          "through": false,
+          "args": [],
+          "auditing": true,
+          "warehousing": true,
+          "searchable": false,
+          "mode": "currency",
+          "currency": {
+            "currency": "MYR",
+            "locale": "en-US"
+          },
+          "isCbBaseline": false,
+          "reference": {
+            "refServiceName": "tasks",
+            "refDatabaseName": "tasks",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "title"
+            ]
+          }
+        },
+        {
+          "fieldName": "status",
+          "type": "Boolean",
+          "enumValues": [],
+          "setValues": [],
+          "jsonSchema": null,
+          "colWidth": 6,
+          "protected": false,
+          "unique": false,
+          "lowercase": false,
+          "uppercase": false,
+          "trim": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "deletable": true,
+          "sortable": false,
+          "required": false,
+          "component": "p_boolean",
+          "label": "Status",
+          "faker": {
+            "module": "datatype",
+            "subModule": "boolean",
+            "skip": false,
+            "_id": "6ab3540e567b7955de05ffa3"
+          },
+          "isMultiple": false,
+          "isManyToMany": false,
+          "index": false,
+          "autocomplete": false,
+          "lazy": false,
+          "reverse": false,
+          "morph": false,
+          "through": false,
+          "args": [],
+          "auditing": true,
+          "warehousing": true,
+          "searchable": false,
+          "mode": "currency",
+          "currency": {
+            "currency": "MYR",
+            "locale": "en-US"
+          },
+          "isCbBaseline": false,
+          "reference": {
+            "identifierFieldName": []
+          }
+        }
+      ],
+      "layout": false,
+      "seeder": [],
+      "skip": false,
+      "downloadable": true,
+      "uploadable": true,
+      "sharable": true,
+      "ai": true,
+      "mobile": true,
+      "warehouse": true,
+      "serviceHooks": {
+        "mustLoginAllBefore": true,
+        "mustLoginCreatedBefore": false,
+        "mustLoginGetBefore": false,
+        "mustLoginFindBefore": false,
+        "mustLoginUpdateBefore": false,
+        "mustLoginPatchBefore": false,
+        "mustLoginRemoveBefore": false,
+        "mustLoginAllAfter": false,
+        "mustLoginFindAfter": false,
+        "mustLoginGetAfter": false,
+        "mustLoginCreatedAfter": false,
+        "mustLoginUpdateAfter": false,
+        "mustLoginPatchAfter": false,
+        "mustLoginRemoveAfter": false,
+        "mustLoginAllError": false,
+        "mustLoginFindError": false,
+        "mustLoginGetError": false,
+        "mustLoginCreatedError": false,
+        "mustLoginUpdateError": false,
+        "mustLoginPatchError": false,
+        "mustLoginRemoveError": false,
+        "_id": "6ab3540e567b7955de05ffa4"
+      },
+      "isCbService": false,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 10,
+        "dialogFieldsPerRow": 3,
+        "appMenu": "My app",
+        "appIcon": "Home",
+        "menu": "Menu 1",
+        "icon": "Email",
+        "menuIcon": "Admin",
+        "menus": [
+          {
+            "label": "Menu 1",
+            "icon": "Admin"
+          }
+        ]
+      }
+    },
+    {
+      "serviceName": "progressNotes",
+      "databaseName": "progress_notes",
+      "displayName": "Progress Notes",
+      "description": "",
+      "icon": "pi pi-box",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [
+        "users"
+      ],
+      "schemaList": [
+        {
+          "fieldName": "task",
+          "type": "ObjectId",
+          "enumValues": [],
+          "setValues": [],
+          "jsonSchema": null,
+          "colWidth": 6,
+          "protected": false,
+          "unique": false,
+          "lowercase": false,
+          "uppercase": false,
+          "trim": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "deletable": true,
+          "sortable": false,
+          "required": false,
+          "component": "dropdown",
+          "label": "Task",
+          "faker": {
+            "module": "database",
+            "subModule": "mongodbObjectId",
+            "skip": false,
+            "_id": "6ab3540e567b7955de05ffa6"
+          },
+          "isMultiple": false,
+          "isManyToMany": false,
+          "index": false,
+          "autocomplete": false,
+          "lazy": false,
+          "reverse": false,
+          "morph": false,
+          "through": false,
+          "args": [],
+          "auditing": true,
+          "warehousing": true,
+          "searchable": false,
+          "mode": "currency",
+          "currency": {
+            "currency": "MYR",
+            "locale": "en-US"
+          },
+          "isCbBaseline": false,
+          "reference": {
+            "refServiceName": "tasks",
+            "refDatabaseName": "tasks",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "title"
+            ]
+          }
+        },
+        {
+          "fieldName": "note",
+          "type": "String",
+          "enumValues": [],
+          "setValues": [],
+          "jsonSchema": null,
+          "colWidth": 6,
+          "protected": false,
+          "unique": false,
+          "lowercase": false,
+          "uppercase": false,
+          "trim": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "deletable": true,
+          "sortable": true,
+          "required": false,
+          "component": "p",
+          "label": "Note",
+          "faker": {
+            "module": "lorem",
+            "subModule": "sentence",
+            "args": "8",
+            "skip": false,
+            "_id": "6ab3540e567b7955de05ffa7"
+          },
+          "isMultiple": false,
+          "isManyToMany": false,
+          "max": 150,
+          "index": true,
+          "autocomplete": false,
+          "lazy": false,
+          "reverse": false,
+          "morph": false,
+          "through": false,
+          "args": [],
+          "auditing": true,
+          "warehousing": true,
+          "searchable": false,
+          "mode": "currency",
+          "currency": {
+            "currency": "MYR",
+            "locale": "en-US"
+          },
+          "isCbBaseline": false,
+          "reference": {
+            "identifierFieldName": []
+          }
+        }
+      ],
+      "layout": false,
+      "seeder": [],
+      "skip": false,
+      "downloadable": true,
+      "uploadable": true,
+      "sharable": true,
+      "ai": true,
+      "mobile": true,
+      "warehouse": true,
+      "serviceHooks": {
+        "mustLoginAllBefore": true,
+        "mustLoginCreatedBefore": false,
+        "mustLoginGetBefore": false,
+        "mustLoginFindBefore": false,
+        "mustLoginUpdateBefore": false,
+        "mustLoginPatchBefore": false,
+        "mustLoginRemoveBefore": false,
+        "mustLoginAllAfter": false,
+        "mustLoginFindAfter": false,
+        "mustLoginGetAfter": false,
+        "mustLoginCreatedAfter": false,
+        "mustLoginUpdateAfter": false,
+        "mustLoginPatchAfter": false,
+        "mustLoginRemoveAfter": false,
+        "mustLoginAllError": false,
+        "mustLoginFindError": false,
+        "mustLoginGetError": false,
+        "mustLoginCreatedError": false,
+        "mustLoginUpdateError": false,
+        "mustLoginPatchError": false,
+        "mustLoginRemoveError": false,
+        "_id": "6ab3540e567b7955de05ffa8"
+      },
+      "isCbService": false,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 10,
+        "dialogFieldsPerRow": 3,
+        "appMenu": "My app",
+        "appIcon": "Home",
+        "menu": "",
+        "icon": "DepartmentAdmin",
+        "menuIcon": "Home",
+        "menus": [
+          {
+            "label": "Menu 1",
+            "icon": "Admin"
+          }
+        ]
+      }
+    },
+    {
+      "serviceName": "leaveApplications",
+      "databaseName": "leaveApplications",
+      "displayName": "Leave applications",
+      "description": "Staff leave requests, from draft through approval.",
+      "icon": "pi pi-calendar",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "HR",
+        "appIcon": "Employees",
+        "menu": "HR",
+        "icon": "Documents",
+        "menuIcon": "Employees",
+        "menus": [
+          {
+            "label": "HR",
+            "icon": "Employees"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "fieldName": "reference",
+          "type": "String",
+          "label": "Reference",
+          "component": "inputText",
+          "required": true,
+          "unique": true,
+          "trim": true,
+          "index": true,
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "min": 2,
+          "max": 40,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "employee",
+          "type": "ObjectId",
+          "label": "Employee",
+          "component": "dropdown",
+          "required": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "employees",
+            "refDatabaseName": "employees",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "fullname"
+            ]
+          }
+        },
+        {
+          "fieldName": "leaveType",
+          "type": "ObjectId",
+          "label": "Leave type",
+          "component": "dropdown",
+          "required": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "leaveTypes",
+            "refDatabaseName": "leaveTypes",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "name"
+            ]
+          }
+        },
+        {
+          "fieldName": "startDate",
+          "type": "Date",
+          "label": "Start date",
+          "component": "p_calendar",
+          "required": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "endDate",
+          "type": "Date",
+          "label": "End date",
+          "component": "p_calendar",
+          "required": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "days",
+          "type": "Number",
+          "label": "Days",
+          "component": "inputNumber",
+          "required": true,
+          "min": 0,
+          "max": 365,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "reason",
+          "type": "String",
+          "label": "Reason",
+          "component": "inputTextarea",
+          "trim": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "colWidth": 12,
+          "max": 500,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "status",
+          "type": "String",
+          "label": "Status",
+          "component": "dropdown",
+          "required": true,
+          "default": "Pending",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Draft",
+            "Pending",
+            "Approved",
+            "Rejected",
+            "Cancelled"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "approver",
+          "type": "ObjectId",
+          "label": "Approver",
+          "component": "dropdown",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "employees",
+            "refDatabaseName": "employees",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "fullname"
+            ]
+          }
+        },
+        {
+          "fieldName": "decidedOn",
+          "type": "Date",
+          "label": "Decided on",
+          "component": "p_calendar",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "decisionNote",
+          "type": "String",
+          "label": "Decision note",
+          "component": "inputTextarea",
+          "trim": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "colWidth": 12,
+          "max": 500,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "hr"
+    },
+    {
+      "serviceName": "workdays",
+      "databaseName": "workdays",
+      "displayName": "Workdays",
+      "description": "One record for each employee day: present, remote, absent, leave, or holiday.",
+      "icon": "pi pi-clock",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "HR",
+        "appIcon": "Employees",
+        "menu": "HR",
+        "icon": "Data",
+        "menuIcon": "Employees",
+        "menus": [
+          {
+            "label": "HR",
+            "icon": "Employees"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "fieldName": "employee",
+          "type": "ObjectId",
+          "label": "Employee",
+          "component": "dropdown",
+          "required": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "employees",
+            "refDatabaseName": "employees",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "fullname"
+            ]
+          }
+        },
+        {
+          "fieldName": "workDate",
+          "type": "Date",
+          "label": "Work date",
+          "component": "p_calendar",
+          "required": true,
+          "index": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "status",
+          "type": "String",
+          "label": "Status",
+          "component": "dropdown",
+          "required": true,
+          "default": "Planned",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Planned",
+            "Present",
+            "Absent",
+            "Remote",
+            "On leave",
+            "Holiday"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "startTime",
+          "type": "String",
+          "label": "Start time",
+          "component": "inputText",
+          "trim": true,
+          "description": "Local time, such as 09:00.",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "max": 8,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "endTime",
+          "type": "String",
+          "label": "End time",
+          "component": "inputText",
+          "trim": true,
+          "description": "Local time, such as 18:00.",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "max": 8,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "hours",
+          "type": "Number",
+          "label": "Hours",
+          "component": "inputNumber",
+          "min": 0,
+          "max": 24,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "leaveApplication",
+          "type": "ObjectId",
+          "label": "Leave application",
+          "component": "dropdown",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "leaveApplications",
+            "refDatabaseName": "leaveApplications",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "reference"
+            ]
+          }
+        },
+        {
+          "fieldName": "notes",
+          "type": "String",
+          "label": "Notes",
+          "component": "inputTextarea",
+          "trim": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "colWidth": 12,
+          "max": 500,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "hr"
+    },
+    {
+      "serviceName": "sprints",
+      "databaseName": "sprints",
+      "displayName": "Sprints",
+      "description": "Time-boxed delivery periods that group HR and delivery tasks.",
+      "icon": "pi pi-flag",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "HR",
+        "appIcon": "Employees",
+        "menu": "HR",
+        "icon": "Report",
+        "menuIcon": "Employees",
+        "menus": [
+          {
+            "label": "HR",
+            "icon": "Employees"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "fieldName": "name",
+          "type": "String",
+          "label": "Name",
+          "component": "inputText",
+          "required": true,
+          "unique": true,
+          "trim": true,
+          "index": true,
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "min": 2,
+          "max": 80,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "goal",
+          "type": "String",
+          "label": "Goal",
+          "component": "inputTextarea",
+          "trim": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "colWidth": 12,
+          "max": 500,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "startDate",
+          "type": "Date",
+          "label": "Start date",
+          "component": "p_calendar",
+          "required": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "endDate",
+          "type": "Date",
+          "label": "End date",
+          "component": "p_calendar",
+          "required": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "status",
+          "type": "String",
+          "label": "Status",
+          "component": "dropdown",
+          "required": true,
+          "default": "Planned",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Planned",
+            "Active",
+            "Completed",
+            "Closed"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "owner",
+          "type": "ObjectId",
+          "label": "Owner",
+          "component": "dropdown",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "employees",
+            "refDatabaseName": "employees",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "fullname"
+            ]
+          }
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "hr"
+    },
+    {
+      "serviceName": "tasks",
+      "databaseName": "tasks",
+      "displayName": "Tasks",
+      "description": "Work items assigned to an employee and grouped in a sprint.",
+      "icon": "pi pi-check-square",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "HR",
+        "appIcon": "Employees",
+        "menu": "HR",
+        "icon": "Files",
+        "menuIcon": "Employees",
+        "menus": [
+          {
+            "label": "HR",
+            "icon": "Employees"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "fieldName": "title",
+          "type": "String",
+          "label": "Title",
+          "component": "inputText",
+          "required": true,
+          "trim": true,
+          "index": true,
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "min": 2,
+          "max": 160,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "description",
+          "type": "String",
+          "label": "Description",
+          "component": "inputTextarea",
+          "trim": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "colWidth": 12,
+          "max": 1000,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "sprint",
+          "type": "ObjectId",
+          "label": "Sprint",
+          "component": "dropdown",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "sprints",
+            "refDatabaseName": "sprints",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "name"
+            ]
+          }
+        },
+        {
+          "fieldName": "assignee",
+          "type": "ObjectId",
+          "label": "Assignee",
+          "component": "dropdown",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "employees",
+            "refDatabaseName": "employees",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "fullname"
+            ]
+          }
+        },
+        {
+          "fieldName": "status",
+          "type": "String",
+          "label": "Status",
+          "component": "dropdown",
+          "required": true,
+          "default": "Backlog",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Backlog",
+            "To do",
+            "In progress",
+            "In review",
+            "Done"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "priority",
+          "type": "String",
+          "label": "Priority",
+          "component": "dropdown",
+          "required": true,
+          "default": "Medium",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Low",
+            "Medium",
+            "High",
+            "Urgent"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "storyPoints",
+          "type": "Number",
+          "label": "Story points",
+          "component": "inputNumber",
+          "min": 0,
+          "max": 100,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "dueDate",
+          "type": "Date",
+          "label": "Due date",
+          "component": "p_calendar",
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "hr"
+    },
+    {
+      "serviceName": "leaveTypes",
+      "databaseName": "leaveTypes",
+      "displayName": "Leave types",
+      "description": "Annual, sick, unpaid, and other leave categories.",
+      "icon": "pi pi-tags",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "HR",
+        "appIcon": "Employees",
+        "menu": "HR",
+        "icon": "Admin",
+        "menuIcon": "Employees",
+        "menus": [
+          {
+            "label": "HR",
+            "icon": "Employees"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "fieldName": "name",
+          "type": "String",
+          "label": "Name",
+          "component": "inputText",
+          "required": true,
+          "unique": true,
+          "trim": true,
+          "index": true,
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "min": 2,
+          "max": 80,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "code",
+          "type": "String",
+          "label": "Code",
+          "component": "inputText",
+          "required": true,
+          "unique": true,
+          "trim": true,
+          "uppercase": true,
+          "index": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "min": 1,
+          "max": 12,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "daysPerYear",
+          "type": "Number",
+          "label": "Days per year",
+          "component": "inputNumber",
+          "required": true,
+          "min": 0,
+          "max": 365,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "paid",
+          "type": "Boolean",
+          "label": "Paid",
+          "component": "p_boolean",
+          "default": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        },
+        {
+          "fieldName": "active",
+          "type": "Boolean",
+          "label": "Active",
+          "component": "p_boolean",
+          "default": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          }
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "hr"
+    },
+    {
+      "serviceName": "customers",
+      "databaseName": "customers",
+      "displayName": "Customers",
+      "description": "People or companies you quote, invoice, and collect payment from.",
+      "icon": "pi pi-users",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "Accounts",
+        "appIcon": "Documents",
+        "menu": "Accounts",
+        "icon": "Employees",
+        "menuIcon": "Documents",
+        "menus": [
+          {
+            "label": "Accounts",
+            "icon": "Documents"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "name",
+          "type": "String",
+          "label": "Name",
+          "component": "inputText",
+          "trim": true,
+          "required": true,
+          "unique": true,
+          "index": true,
+          "min": 2,
+          "max": 120
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "email",
+          "type": "String",
+          "label": "Email",
+          "component": "inputText",
+          "trim": true,
+          "max": 160
+        },
+        {
+          "searchable": false,
+          "sortable": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "phone",
+          "type": "String",
+          "label": "Phone",
+          "component": "inputText",
+          "trim": true,
+          "max": 40
+        },
+        {
+          "searchable": false,
+          "sortable": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "billingAddress",
+          "type": "String",
+          "label": "Billing address",
+          "component": "inputText",
+          "trim": true,
+          "max": 250
+        },
+        {
+          "searchable": false,
+          "sortable": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "taxNumber",
+          "type": "String",
+          "label": "Tax number",
+          "component": "inputText",
+          "trim": true,
+          "max": 40
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Due on receipt",
+            "Net 7",
+            "Net 15",
+            "Net 30",
+            "Net 60"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "paymentTerms",
+          "type": "String",
+          "label": "Payment terms",
+          "component": "dropdown",
+          "required": false,
+          "default": "Net 30"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "active",
+          "type": "Boolean",
+          "label": "Active",
+          "component": "p_boolean",
+          "default": true
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "accounts"
+    },
+    {
+      "serviceName": "products",
+      "databaseName": "products",
+      "displayName": "Products",
+      "description": "Products and services you sell on quotations and invoices.",
+      "icon": "pi pi-box",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "Accounts",
+        "appIcon": "Documents",
+        "menu": "Accounts",
+        "icon": "Data",
+        "menuIcon": "Documents",
+        "menus": [
+          {
+            "label": "Accounts",
+            "icon": "Documents"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "name",
+          "type": "String",
+          "label": "Name",
+          "component": "inputText",
+          "trim": true,
+          "required": true,
+          "unique": true,
+          "index": true,
+          "min": 2,
+          "max": 120
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "code",
+          "type": "String",
+          "label": "Code",
+          "component": "inputText",
+          "trim": true,
+          "required": true,
+          "unique": true,
+          "index": true,
+          "uppercase": true,
+          "min": 1,
+          "max": 30
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Product",
+            "Service"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "itemType",
+          "type": "String",
+          "label": "Item type",
+          "component": "dropdown",
+          "required": true,
+          "default": "Service"
+        },
+        {
+          "searchable": false,
+          "sortable": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "description",
+          "type": "String",
+          "label": "Description",
+          "component": "inputTextarea",
+          "trim": true,
+          "colWidth": 12,
+          "max": 500
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "unitPrice",
+          "type": "Number",
+          "label": "Unit price",
+          "component": "inputNumber",
+          "required": true,
+          "min": 0,
+          "max": 100000000,
+          "default": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "taxRate",
+          "type": "Number",
+          "label": "Tax rate %",
+          "component": "inputNumber",
+          "min": 0,
+          "max": 100,
+          "default": 0
+        },
+        {
+          "searchable": false,
+          "sortable": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "unit",
+          "type": "String",
+          "label": "Unit",
+          "component": "inputText",
+          "trim": true,
+          "default": "each",
+          "max": 20
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "active",
+          "type": "Boolean",
+          "label": "Active",
+          "component": "p_boolean",
+          "default": true
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "accounts"
+    },
+    {
+      "serviceName": "quotations",
+      "databaseName": "quotations",
+      "displayName": "Quotations",
+      "description": "Sales quotes sent to customers before invoicing.",
+      "icon": "pi pi-file",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "Accounts",
+        "appIcon": "Documents",
+        "menu": "Accounts",
+        "icon": "Documents",
+        "menuIcon": "Documents",
+        "menus": [
+          {
+            "label": "Accounts",
+            "icon": "Documents"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "reference",
+          "type": "String",
+          "label": "Reference",
+          "component": "inputText",
+          "trim": true,
+          "required": true,
+          "unique": true,
+          "index": true,
+          "min": 2,
+          "max": 40
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "customers",
+            "refDatabaseName": "customers",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "name"
+            ]
+          },
+          "fieldName": "customer",
+          "type": "ObjectId",
+          "label": "Customer",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "quoteDate",
+          "type": "Date",
+          "label": "Quote date",
+          "component": "p_calendar",
+          "required": true
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "validUntil",
+          "type": "Date",
+          "label": "Valid until",
+          "component": "p_calendar",
+          "required": false
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Draft",
+            "Sent",
+            "Accepted",
+            "Rejected",
+            "Expired"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "status",
+          "type": "String",
+          "label": "Status",
+          "component": "dropdown",
+          "required": true,
+          "default": "Draft"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "subtotal",
+          "type": "Number",
+          "label": "Subtotal",
+          "component": "inputNumber",
+          "min": 0,
+          "max": 100000000,
+          "default": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "taxAmount",
+          "type": "Number",
+          "label": "Tax amount",
+          "component": "inputNumber",
+          "min": 0,
+          "max": 100000000,
+          "default": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "total",
+          "type": "Number",
+          "label": "Total",
+          "component": "inputNumber",
+          "required": true,
+          "min": 0,
+          "max": 100000000,
+          "default": 0
+        },
+        {
+          "searchable": false,
+          "sortable": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "notes",
+          "type": "String",
+          "label": "Notes",
+          "component": "inputTextarea",
+          "trim": true,
+          "colWidth": 12,
+          "max": 1000
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "accounts"
+    },
+    {
+      "serviceName": "invoices",
+      "databaseName": "invoices",
+      "displayName": "Invoices",
+      "description": "Bills issued to customers for products and services.",
+      "icon": "pi pi-file-edit",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "Accounts",
+        "appIcon": "Documents",
+        "menu": "Accounts",
+        "icon": "Files",
+        "menuIcon": "Documents",
+        "menus": [
+          {
+            "label": "Accounts",
+            "icon": "Documents"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "reference",
+          "type": "String",
+          "label": "Reference",
+          "component": "inputText",
+          "trim": true,
+          "required": true,
+          "unique": true,
+          "index": true,
+          "min": 2,
+          "max": 40
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "customers",
+            "refDatabaseName": "customers",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "name"
+            ]
+          },
+          "fieldName": "customer",
+          "type": "ObjectId",
+          "label": "Customer",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "quotations",
+            "refDatabaseName": "quotations",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "reference"
+            ]
+          },
+          "fieldName": "quotation",
+          "type": "ObjectId",
+          "label": "Quotation",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "invoiceDate",
+          "type": "Date",
+          "label": "Invoice date",
+          "component": "p_calendar",
+          "required": true
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "dueDate",
+          "type": "Date",
+          "label": "Due date",
+          "component": "p_calendar",
+          "required": false
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Draft",
+            "Sent",
+            "Partially paid",
+            "Paid",
+            "Overdue",
+            "Cancelled"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "status",
+          "type": "String",
+          "label": "Status",
+          "component": "dropdown",
+          "required": true,
+          "default": "Draft"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "subtotal",
+          "type": "Number",
+          "label": "Subtotal",
+          "component": "inputNumber",
+          "min": 0,
+          "max": 100000000,
+          "default": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "taxAmount",
+          "type": "Number",
+          "label": "Tax amount",
+          "component": "inputNumber",
+          "min": 0,
+          "max": 100000000,
+          "default": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "total",
+          "type": "Number",
+          "label": "Total",
+          "component": "inputNumber",
+          "required": true,
+          "min": 0,
+          "max": 100000000,
+          "default": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "amountPaid",
+          "type": "Number",
+          "label": "Amount paid",
+          "component": "inputNumber",
+          "min": 0,
+          "max": 100000000,
+          "default": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "balance",
+          "type": "Number",
+          "label": "Balance",
+          "component": "inputNumber",
+          "min": 0,
+          "max": 100000000,
+          "default": 0
+        },
+        {
+          "searchable": false,
+          "sortable": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "notes",
+          "type": "String",
+          "label": "Notes",
+          "component": "inputTextarea",
+          "trim": true,
+          "colWidth": 12,
+          "max": 1000
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "accounts"
+    },
+    {
+      "serviceName": "payments",
+      "databaseName": "payments",
+      "displayName": "Payments",
+      "description": "Money received against customer invoices.",
+      "icon": "pi pi-wallet",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "Accounts",
+        "appIcon": "Documents",
+        "menu": "Accounts",
+        "icon": "Report",
+        "menuIcon": "Documents",
+        "menus": [
+          {
+            "label": "Accounts",
+            "icon": "Documents"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "reference",
+          "type": "String",
+          "label": "Reference",
+          "component": "inputText",
+          "trim": true,
+          "required": true,
+          "unique": true,
+          "index": true,
+          "min": 2,
+          "max": 40
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "invoices",
+            "refDatabaseName": "invoices",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "reference"
+            ]
+          },
+          "fieldName": "invoice",
+          "type": "ObjectId",
+          "label": "Invoice",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "customers",
+            "refDatabaseName": "customers",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "name"
+            ]
+          },
+          "fieldName": "customer",
+          "type": "ObjectId",
+          "label": "Customer",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "paymentDate",
+          "type": "Date",
+          "label": "Payment date",
+          "component": "p_calendar",
+          "required": true
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "amount",
+          "type": "Number",
+          "label": "Amount",
+          "component": "inputNumber",
+          "required": true,
+          "min": 0,
+          "max": 100000000,
+          "default": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Cash",
+            "Bank transfer",
+            "Card",
+            "Cheque",
+            "Other"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "method",
+          "type": "String",
+          "label": "Method",
+          "component": "dropdown",
+          "required": true,
+          "default": "Bank transfer"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Pending",
+            "Completed",
+            "Failed",
+            "Refunded"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "status",
+          "type": "String",
+          "label": "Status",
+          "component": "dropdown",
+          "required": true,
+          "default": "Completed"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "chartAccounts",
+            "refDatabaseName": "chartAccounts",
+            "relationshipType": "one-to-one",
+            "identifierFieldName": [
+              "name"
+            ]
+          },
+          "fieldName": "depositAccount",
+          "type": "ObjectId",
+          "label": "Deposit account",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "notes",
+          "type": "String",
+          "label": "Notes",
+          "component": "inputTextarea",
+          "trim": true,
+          "colWidth": 12,
+          "max": 500
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "accounts"
+    },
+    {
+      "serviceName": "chartAccounts",
+      "databaseName": "chartAccounts",
+      "displayName": "Chart of accounts",
+      "description": "Ledger accounts used to classify income, expense, assets, and liabilities.",
+      "icon": "pi pi-book",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "Accounts",
+        "appIcon": "Documents",
+        "menu": "Accounts",
+        "icon": "Admin",
+        "menuIcon": "Documents",
+        "menus": [
+          {
+            "label": "Accounts",
+            "icon": "Documents"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "code",
+          "type": "String",
+          "label": "Code",
+          "component": "inputText",
+          "trim": true,
+          "required": true,
+          "unique": true,
+          "index": true,
+          "uppercase": true,
+          "min": 2,
+          "max": 20
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "name",
+          "type": "String",
+          "label": "Name",
+          "component": "inputText",
+          "trim": true,
+          "required": true,
+          "unique": true,
+          "index": true,
+          "min": 2,
+          "max": 120
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Asset",
+            "Liability",
+            "Equity",
+            "Income",
+            "Expense"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "accountType",
+          "type": "String",
+          "label": "Account type",
+          "component": "dropdown",
+          "required": true,
+          "default": "Income"
+        },
+        {
+          "searchable": false,
+          "sortable": false,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "description",
+          "type": "String",
+          "label": "Description",
+          "component": "inputTextarea",
+          "trim": true,
+          "colWidth": 12,
+          "max": 500
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "fieldName": "active",
+          "type": "Boolean",
+          "label": "Active",
+          "component": "p_boolean",
+          "default": true
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "accounts"
+    },
+    {
+      "serviceName": "leads",
+      "databaseName": "leads",
+      "displayName": "Leads",
+      "description": "Prospective customers before qualification — Salesforce Lead.",
+      "icon": "pi pi-user-plus",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "CRM",
+        "appIcon": "Users",
+        "menu": "CRM",
+        "icon": "Users",
+        "menuIcon": "Users",
+        "menus": [
+          {
+            "label": "CRM",
+            "icon": "Users"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "fullName",
+          "type": "String",
+          "label": "Full name",
+          "component": "inputText",
+          "min": 2,
+          "max": 120
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "company",
+          "type": "String",
+          "label": "Company",
+          "component": "inputText",
+          "max": 120
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "email",
+          "type": "String",
+          "label": "Email",
+          "component": "inputText",
+          "max": 160
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "phone",
+          "type": "String",
+          "label": "Phone",
+          "component": "inputText",
+          "max": 40
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "mobile",
+          "type": "String",
+          "label": "Mobile",
+          "component": "inputText",
+          "max": 40
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "title",
+          "type": "String",
+          "label": "Title",
+          "component": "inputText",
+          "max": 80
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "New",
+            "Working",
+            "Nurturing",
+            "Qualified",
+            "Unqualified"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "status",
+          "type": "String",
+          "label": "Status",
+          "component": "dropdown",
+          "default": "New"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Web",
+            "Phone Inquiry",
+            "Partner Referral",
+            "Purchased List",
+            "Event",
+            "Other"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "source",
+          "type": "String",
+          "label": "Lead source",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Hot",
+            "Warm",
+            "Cold"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "rating",
+          "type": "String",
+          "label": "Rating",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Technology",
+            "Manufacturing",
+            "Finance",
+            "Healthcare",
+            "Retail",
+            "Other"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "industry",
+          "type": "String",
+          "label": "Industry",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "annualRevenue",
+          "type": "Number",
+          "label": "Annual revenue",
+          "component": "inputNumber",
+          "min": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "numberOfEmployees",
+          "type": "Number",
+          "label": "Employees",
+          "component": "inputNumber",
+          "min": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "street",
+          "type": "String",
+          "label": "Street",
+          "component": "inputText",
+          "max": 160
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "city",
+          "type": "String",
+          "label": "City",
+          "component": "inputText",
+          "max": 80
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "country",
+          "type": "String",
+          "label": "Country",
+          "component": "inputText",
+          "max": 80
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "ownerName",
+          "type": "String",
+          "label": "Lead owner",
+          "component": "inputText",
+          "max": 120
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "notes",
+          "type": "String",
+          "label": "Description",
+          "component": "inputTextarea",
+          "colWidth": 12,
+          "max": 2000
+        }
+      ],
+      "seeder": [
+        {
+          "fullName": "Priya Nair",
+          "company": "Bright Labs",
+          "email": "priya@brightlabs.io",
+          "phone": "+60 12-345 6789",
+          "title": "CTO",
+          "status": "New",
+          "source": "Web",
+          "rating": "Hot",
+          "industry": "Technology",
+          "city": "Singapore",
+          "ownerName": "Alex Tan"
+        },
+        {
+          "fullName": "James Cole",
+          "company": "Northwind",
+          "email": "james@northwind.com",
+          "status": "Working",
+          "source": "Partner Referral",
+          "rating": "Warm",
+          "industry": "Retail",
+          "city": "KL",
+          "ownerName": "Alex Tan"
+        },
+        {
+          "fullName": "Mei Chen",
+          "company": "Umbrella Health",
+          "email": "mei@umbrella.health",
+          "status": "Nurturing",
+          "source": "Event",
+          "rating": "Cold",
+          "industry": "Healthcare",
+          "ownerName": "Sara Lim"
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "crm"
+    },
+    {
+      "serviceName": "crmAccounts",
+      "databaseName": "crmAccounts",
+      "displayName": "Accounts",
+      "description": "Organizations you sell to — Salesforce Account.",
+      "icon": "pi pi-building",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "CRM",
+        "appIcon": "Users",
+        "menu": "CRM",
+        "icon": "Users",
+        "menuIcon": "Users",
+        "menus": [
+          {
+            "label": "CRM",
+            "icon": "Users"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": true,
+          "trim": true,
+          "required": true,
+          "fieldName": "name",
+          "type": "String",
+          "label": "Account name",
+          "component": "inputText",
+          "index": true,
+          "min": 2,
+          "max": 160
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "accountNumber",
+          "type": "String",
+          "label": "Account number",
+          "component": "inputText",
+          "max": 40
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Customer",
+            "Prospect",
+            "Partner",
+            "Competitor",
+            "Other"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "accountType",
+          "type": "String",
+          "label": "Type",
+          "component": "dropdown",
+          "default": "Prospect"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Technology",
+            "Manufacturing",
+            "Finance",
+            "Healthcare",
+            "Retail",
+            "Other"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "industry",
+          "type": "String",
+          "label": "Industry",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "website",
+          "type": "String",
+          "label": "Website",
+          "component": "inputText",
+          "max": 200
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "phone",
+          "type": "String",
+          "label": "Phone",
+          "component": "inputText",
+          "max": 40
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "annualRevenue",
+          "type": "Number",
+          "label": "Annual revenue",
+          "component": "inputNumber",
+          "min": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "employees",
+          "type": "Number",
+          "label": "Employees",
+          "component": "inputNumber",
+          "min": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "billingStreet",
+          "type": "String",
+          "label": "Billing street",
+          "component": "inputText",
+          "max": 160
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "billingCity",
+          "type": "String",
+          "label": "Billing city",
+          "component": "inputText",
+          "max": 80
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "billingCountry",
+          "type": "String",
+          "label": "Billing country",
+          "component": "inputText",
+          "max": 80
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "ownerName",
+          "type": "String",
+          "label": "Account owner",
+          "component": "inputText",
+          "max": 120
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Gold",
+            "Silver",
+            "Bronze",
+            "None"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "sla",
+          "type": "String",
+          "label": "SLA",
+          "component": "dropdown",
+          "default": "None"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "description",
+          "type": "String",
+          "label": "Description",
+          "component": "inputTextarea",
+          "colWidth": 12,
+          "max": 2000
+        }
+      ],
+      "seeder": [
+        {
+          "name": "Acme Trading",
+          "accountNumber": "A-1001",
+          "accountType": "Customer",
+          "industry": "Retail",
+          "website": "https://acme.example",
+          "billingCity": "Kuala Lumpur",
+          "annualRevenue": 2500000,
+          "employees": 120,
+          "ownerName": "Alex Tan",
+          "sla": "Gold"
+        },
+        {
+          "name": "Bright Labs",
+          "accountNumber": "A-1002",
+          "accountType": "Prospect",
+          "industry": "Technology",
+          "billingCity": "Singapore",
+          "annualRevenue": 800000,
+          "employees": 35,
+          "ownerName": "Sara Lim",
+          "sla": "Silver"
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "crm"
+    },
+    {
+      "serviceName": "contacts",
+      "databaseName": "contacts",
+      "displayName": "Contacts",
+      "description": "People related to accounts — Salesforce Contact.",
+      "icon": "pi pi-id-card",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "CRM",
+        "appIcon": "Users",
+        "menu": "CRM",
+        "icon": "Users",
+        "menuIcon": "Users",
+        "menus": [
+          {
+            "label": "CRM",
+            "icon": "Users"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "fullName",
+          "type": "String",
+          "label": "Full name",
+          "component": "inputText",
+          "min": 2,
+          "max": 120
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "email",
+          "type": "String",
+          "label": "Email",
+          "component": "inputText",
+          "max": 160
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "phone",
+          "type": "String",
+          "label": "Phone",
+          "component": "inputText",
+          "max": 40
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "mobile",
+          "type": "String",
+          "label": "Mobile",
+          "component": "inputText",
+          "max": 40
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "title",
+          "type": "String",
+          "label": "Title",
+          "component": "inputText",
+          "max": 80
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "department",
+          "type": "String",
+          "label": "Department",
+          "component": "inputText",
+          "max": 80
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "crmAccounts",
+            "relationshipType": "many-to-one",
+            "identifierFieldName": [
+              "name"
+            ]
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "account",
+          "type": "ObjectId",
+          "label": "Account",
+          "component": "ObjectId"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "reportsTo",
+          "type": "String",
+          "label": "Reports to",
+          "component": "inputText",
+          "max": 120
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "isPrimary",
+          "type": "Boolean",
+          "label": "Primary contact",
+          "component": "p_boolean",
+          "default": false
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "ownerName",
+          "type": "String",
+          "label": "Contact owner",
+          "component": "inputText",
+          "max": 120
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "mailingCity",
+          "type": "String",
+          "label": "Mailing city",
+          "component": "inputText",
+          "max": 80
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "notes",
+          "type": "String",
+          "label": "Description",
+          "component": "inputTextarea",
+          "colWidth": 12,
+          "max": 2000
+        }
+      ],
+      "seeder": [
+        {
+          "fullName": "Sarah Lim",
+          "email": "sarah@acme.example",
+          "title": "Procurement Lead",
+          "department": "Purchasing",
+          "isPrimary": true,
+          "ownerName": "Alex Tan"
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "crm"
+    },
+    {
+      "serviceName": "opportunities",
+      "databaseName": "opportunities",
+      "displayName": "Opportunities",
+      "description": "Deals in the sales pipeline — Salesforce Opportunity.",
+      "icon": "pi pi-chart-line",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "CRM",
+        "appIcon": "Users",
+        "menu": "CRM",
+        "icon": "Users",
+        "menuIcon": "Users",
+        "menus": [
+          {
+            "label": "CRM",
+            "icon": "Users"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "name",
+          "type": "String",
+          "label": "Opportunity name",
+          "component": "inputText",
+          "min": 2,
+          "max": 160
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "crmAccounts",
+            "relationshipType": "many-to-one",
+            "identifierFieldName": [
+              "name"
+            ]
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "account",
+          "type": "ObjectId",
+          "label": "Account",
+          "component": "ObjectId"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "amount",
+          "type": "Number",
+          "label": "Amount",
+          "component": "inputNumber",
+          "min": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Prospecting",
+            "Qualification",
+            "Needs Analysis",
+            "Proposal",
+            "Negotiation",
+            "Closed Won",
+            "Closed Lost"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "stage",
+          "type": "String",
+          "label": "Stage",
+          "component": "dropdown",
+          "default": "Prospecting"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Pipeline",
+            "Best Case",
+            "Commit",
+            "Closed",
+            "Omitted"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "forecastCategory",
+          "type": "String",
+          "label": "Forecast category",
+          "component": "dropdown",
+          "default": "Pipeline"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "probability",
+          "type": "Number",
+          "label": "Probability %",
+          "component": "inputNumber",
+          "min": 0,
+          "max": 100,
+          "default": 10
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "closeDate",
+          "type": "Date",
+          "label": "Close date",
+          "component": "calendar"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "New Business",
+            "Existing Business",
+            "Renewal"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "opportunityType",
+          "type": "String",
+          "label": "Type",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Web",
+            "Phone Inquiry",
+            "Partner Referral",
+            "Purchased List",
+            "Event",
+            "Other"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "leadSource",
+          "type": "String",
+          "label": "Lead source",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "nextStep",
+          "type": "String",
+          "label": "Next step",
+          "component": "inputText",
+          "max": 200
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "competitor",
+          "type": "String",
+          "label": "Main competitor",
+          "component": "inputText",
+          "max": 120
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "ownerName",
+          "type": "String",
+          "label": "Opportunity owner",
+          "component": "inputText",
+          "max": 120
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "description",
+          "type": "String",
+          "label": "Description",
+          "component": "inputTextarea",
+          "colWidth": 12,
+          "max": 2000
+        }
+      ],
+      "seeder": [
+        {
+          "name": "Acme — POS rollout",
+          "amount": 85000,
+          "stage": "Proposal",
+          "forecastCategory": "Commit",
+          "probability": 60,
+          "closeDate": "2026-12-31",
+          "opportunityType": "New Business",
+          "nextStep": "Send revised quote",
+          "ownerName": "Alex Tan"
+        },
+        {
+          "name": "Bright Labs — Pilot",
+          "amount": 22000,
+          "stage": "Qualification",
+          "forecastCategory": "Pipeline",
+          "probability": 25,
+          "closeDate": "2027-01-15",
+          "opportunityType": "New Business",
+          "nextStep": "Discovery call",
+          "ownerName": "Sara Lim"
+        },
+        {
+          "name": "Northwind renew",
+          "amount": 14500,
+          "stage": "Negotiation",
+          "forecastCategory": "Best Case",
+          "probability": 75,
+          "closeDate": "2026-12-20",
+          "opportunityType": "Renewal",
+          "nextStep": "Final pricing",
+          "ownerName": "Alex Tan"
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "crm"
+    },
+    {
+      "serviceName": "activities",
+      "databaseName": "activities",
+      "displayName": "Activities",
+      "description": "Calls, meetings, tasks, and emails — Salesforce Tasks/Events.",
+      "icon": "pi pi-calendar",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "CRM",
+        "appIcon": "Users",
+        "menu": "CRM",
+        "icon": "Users",
+        "menuIcon": "Users",
+        "menus": [
+          {
+            "label": "CRM",
+            "icon": "Users"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "subject",
+          "type": "String",
+          "label": "Subject",
+          "component": "inputText",
+          "min": 2,
+          "max": 160
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Call",
+            "Meeting",
+            "Task",
+            "Email"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "activityType",
+          "type": "String",
+          "label": "Type",
+          "component": "dropdown",
+          "default": "Task"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Open",
+            "Completed",
+            "Cancelled"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "status",
+          "type": "String",
+          "label": "Status",
+          "component": "dropdown",
+          "default": "Open"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "High",
+            "Normal",
+            "Low"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "priority",
+          "type": "String",
+          "label": "Priority",
+          "component": "dropdown",
+          "default": "Normal"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "dueDate",
+          "type": "Date",
+          "label": "Due date",
+          "component": "calendar"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "crmAccounts",
+            "relationshipType": "many-to-one",
+            "identifierFieldName": [
+              "name"
+            ]
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "relatedAccount",
+          "type": "ObjectId",
+          "label": "Related account",
+          "component": "ObjectId"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "opportunities",
+            "relationshipType": "many-to-one",
+            "identifierFieldName": [
+              "name"
+            ]
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "relatedOpportunity",
+          "type": "ObjectId",
+          "label": "Related opportunity",
+          "component": "ObjectId"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "relatedContact",
+          "type": "String",
+          "label": "Related contact",
+          "component": "inputText",
+          "max": 120
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "ownerName",
+          "type": "String",
+          "label": "Assigned to",
+          "component": "inputText",
+          "max": 120
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "description",
+          "type": "String",
+          "label": "Comments",
+          "component": "inputTextarea",
+          "colWidth": 12,
+          "max": 2000
+        }
+      ],
+      "seeder": [
+        {
+          "subject": "Discovery call with Bright Labs",
+          "activityType": "Call",
+          "status": "Open",
+          "priority": "High",
+          "ownerName": "Sara Lim",
+          "dueDate": "2026-12-16"
+        },
+        {
+          "subject": "Send proposal to Acme",
+          "activityType": "Task",
+          "status": "Open",
+          "priority": "Normal",
+          "ownerName": "Alex Tan",
+          "dueDate": "2026-12-16"
+        },
+        {
+          "subject": "Renewal check-in Northwind",
+          "activityType": "Meeting",
+          "status": "Open",
+          "priority": "High",
+          "ownerName": "Alex Tan"
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "crm"
+    },
+    {
+      "serviceName": "cases",
+      "databaseName": "cases",
+      "displayName": "Cases",
+      "description": "Customer support cases — Salesforce Case.",
+      "icon": "pi pi-ticket",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "CRM",
+        "appIcon": "Users",
+        "menu": "CRM",
+        "icon": "Users",
+        "menuIcon": "Users",
+        "menus": [
+          {
+            "label": "CRM",
+            "icon": "Users"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "caseNumber",
+          "type": "String",
+          "label": "Case number",
+          "component": "inputText",
+          "max": 40
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "subject",
+          "type": "String",
+          "label": "Subject",
+          "component": "inputText",
+          "min": 2,
+          "max": 200
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "New",
+            "Working",
+            "Escalated",
+            "Closed"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "status",
+          "type": "String",
+          "label": "Status",
+          "component": "dropdown",
+          "default": "New"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "High",
+            "Medium",
+            "Low"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "priority",
+          "type": "String",
+          "label": "Priority",
+          "component": "dropdown",
+          "default": "Medium"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Email",
+            "Phone",
+            "Web",
+            "Chat"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "origin",
+          "type": "String",
+          "label": "Case origin",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Problem",
+            "Feature Request",
+            "Question",
+            "Other"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "type",
+          "type": "String",
+          "label": "Type",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "refServiceName": "crmAccounts",
+            "relationshipType": "many-to-one",
+            "identifierFieldName": [
+              "name"
+            ]
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "account",
+          "type": "ObjectId",
+          "label": "Account",
+          "component": "ObjectId"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "contactName",
+          "type": "String",
+          "label": "Contact name",
+          "component": "inputText",
+          "max": 120
+        },
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "ownerName",
+          "type": "String",
+          "label": "Case owner",
+          "component": "inputText",
+          "max": 120
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "description",
+          "type": "String",
+          "label": "Description",
+          "component": "inputTextarea",
+          "colWidth": 12,
+          "max": 2000
+        }
+      ],
+      "seeder": [
+        {
+          "caseNumber": "00001001",
+          "subject": "POS terminal offline",
+          "status": "New",
+          "priority": "High",
+          "origin": "Phone",
+          "type": "Problem",
+          "contactName": "Sarah Lim",
+          "ownerName": "Alex Tan"
+        },
+        {
+          "caseNumber": "00001002",
+          "subject": "Billing question on renew",
+          "status": "Working",
+          "priority": "Medium",
+          "origin": "Email",
+          "type": "Question",
+          "ownerName": "Sara Lim"
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "crm"
+    },
+    {
+      "serviceName": "campaigns",
+      "databaseName": "campaigns",
+      "displayName": "Campaigns",
+      "description": "Marketing campaigns that generate leads — Salesforce Campaign.",
+      "icon": "pi pi-megaphone",
+      "timestamp": true,
+      "createdBy": true,
+      "updatedBy": true,
+      "create": true,
+      "edit": true,
+      "delete": true,
+      "single": true,
+      "sidebar": [],
+      "skip": false,
+      "downloadable": true,
+      "ui": {
+        "theme": "lara-light-teal",
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "14px",
+        "tableColWidth": 8,
+        "dialogFieldsPerRow": 2,
+        "appMenu": "CRM",
+        "appIcon": "Users",
+        "menu": "CRM",
+        "icon": "Users",
+        "menuIcon": "Users",
+        "menus": [
+          {
+            "label": "CRM",
+            "icon": "Users"
+          }
+        ]
+      },
+      "schemaList": [
+        {
+          "searchable": true,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "name",
+          "type": "String",
+          "label": "Campaign name",
+          "component": "inputText",
+          "min": 2,
+          "max": 160
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Planned",
+            "In Progress",
+            "Completed",
+            "Aborted"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": true,
+          "fieldName": "status",
+          "type": "String",
+          "label": "Status",
+          "component": "dropdown",
+          "default": "Planned"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [
+            "Email",
+            "Event",
+            "Webinar",
+            "Advertisement",
+            "Other"
+          ],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "type",
+          "type": "String",
+          "label": "Type",
+          "component": "dropdown"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "startDate",
+          "type": "Date",
+          "label": "Start date",
+          "component": "calendar"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "endDate",
+          "type": "Date",
+          "label": "End date",
+          "component": "calendar"
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "budgetedCost",
+          "type": "Number",
+          "label": "Budgeted cost",
+          "component": "inputNumber",
+          "min": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "actualCost",
+          "type": "Number",
+          "label": "Actual cost",
+          "component": "inputNumber",
+          "min": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "expectedRevenue",
+          "type": "Number",
+          "label": "Expected revenue",
+          "component": "inputNumber",
+          "min": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "numberOfLeads",
+          "type": "Number",
+          "label": "Leads in campaign",
+          "component": "inputNumber",
+          "min": 0
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": true,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "ownerName",
+          "type": "String",
+          "label": "Campaign owner",
+          "component": "inputText",
+          "max": 120
+        },
+        {
+          "searchable": false,
+          "sortable": true,
+          "display": true,
+          "displayOnEdit": true,
+          "displayOnSingle": true,
+          "displayOnDataTable": false,
+          "creatable": true,
+          "editable": true,
+          "enumValues": [],
+          "reference": {
+            "identifierFieldName": []
+          },
+          "unique": false,
+          "trim": true,
+          "required": false,
+          "fieldName": "description",
+          "type": "String",
+          "label": "Description",
+          "component": "inputTextarea",
+          "colWidth": 12,
+          "max": 2000
+        }
+      ],
+      "seeder": [
+        {
+          "name": "Q4 Webinar — Modern POS",
+          "status": "In Progress",
+          "type": "Webinar",
+          "budgetedCost": 5000,
+          "expectedRevenue": 120000,
+          "numberOfLeads": 48,
+          "ownerName": "Sara Lim"
+        },
+        {
+          "name": "Partner referral push",
+          "status": "Planned",
+          "type": "Advertisement",
+          "budgetedCost": 2000,
+          "expectedRevenue": 40000,
+          "numberOfLeads": 0,
+          "ownerName": "Alex Tan"
+        }
+      ],
+      "isCbService": true,
+      "isMarketplaceService": true,
+      "marketplaceAppKey": "crm"
+    }
+  ],
+  "cbServices": [],
+  "installedMarketplaceApps": [
+    "hr",
+    "accounts",
+    "crm"
+  ]
+}

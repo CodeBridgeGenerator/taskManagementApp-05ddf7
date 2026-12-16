@@ -1,0 +1,25 @@
+[
+    {
+        "subject": "Discovery call with Bright Labs",
+        "activityType": "Call",
+        "status": "Open",
+        "priority": "High",
+        "ownerName": "Sara Lim",
+        "dueDate": "2026-12-16"
+    },
+    {
+        "subject": "Send proposal to Acme",
+        "activityType": "Task",
+        "status": "Open",
+        "priority": "Normal",
+        "ownerName": "Alex Tan",
+        "dueDate": "2026-12-16"
+    },
+    {
+        "subject": "Renewal check-in Northwind",
+        "activityType": "Meeting",
+        "status": "Open",
+        "priority": "High",
+        "ownerName": "Alex Tan"
+    }
+]
